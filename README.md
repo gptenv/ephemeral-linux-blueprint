@@ -27,4 +27,8 @@ The planner produces configuration guidance only; it provisions no host and stor
 
 Contact: jeremy@jeremycarter.ca
 
+## Support
+
+If this tool saves you time, you can sponsor its development: [defcron](https://github.com/sponsors/defcron) or [gptenv](https://github.com/sponsors/gptenv).
+
 MIT License.
